@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NationalPark xmlns="https://aditimohanj.github.io/assignment4"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:schemaLocation="https://aditimohanj.github.io/assignment4 https://aditimohanj.github.io/assignment4/NationalParks.xsd">
+
+  <NationalPark Rating="4.9">
+    <Name>Grand Canyon</Name>
+    <Name>DuplicateName</Name>
+    <Phone>928-638-7496</Phone>
+    <Phone>888-297-2757</Phone>
+    <Phone>866-499-2574</Phone>
+    <Address NearestAirport="FlagStaff">
+      <Number>8</Number>
+      <Street>S Entrance Road</Street>
+      <City>Grand Canyon</City>
+      <State>AZ</State>
+      <Zip>86023</Zip>
+    </Address>
+  </NationalPark>
+
+  <NationalPark Rating="5">
+    <Name>Olympic</Name>
+    <Address NearestAirport="Seattle-Tacoma International Airport">
+      <Number>600</Number>
+      <Street>Park Rd</Street>
+      <City>Port Angeles</City>
+      <State>WA</State>
+      <Zip>98362</Zip>
+    </Address>
+  </NationalPark>
+
+  <NationalPark Rating="4">
+    <Name>Saguaro</Name>
+    <Phone>520-733-5153</Phone>
+    <Address>
+      <Number>3693</Number>
+      <Street>Old Spanish Trail</Street>
+      <City>Tucson</City>
+      <State>AZ</State>
+      <Zip>85730</Zip>
+  </NationalPark>
+
+  <NationalPark>
+    <Name>Niagara Falls</Name>
+    <Phone>716-278-1794</Phone>
+    <Address NearestAirport="Buffalo Niagara International Airport">
+      <Number>332</Number>
+      <Street>Prospect St</Street>
+      <City>Niagara Falls</City>
+      <State>NY</State>
+      <Zip>14303</Zip>
+    </Address>
+  </NationalPark>
+
+  <NationalPark Rating="3">
+    <Name>Zion</Name>
+    <Phone>435-772-3256</Phone>
+    <Address NearestAirport="Salt Lake City International Airport">
+      <Number>1</Number>
+      <Street>Zion Park Blvd</Street>
+      <City>Springdale</City>
+      <State>UT</State>
+      <Zip>84767</Zip>
+    </Address>
+  </NationalPark>
+
+</NationalPark>
